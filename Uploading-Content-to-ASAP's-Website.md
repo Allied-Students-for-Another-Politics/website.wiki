@@ -1,5 +1,3 @@
-# Uploading Content to ASAP's Website
-
 This guide explains how to add a new page, post, or some other form of content to Allied Students for Another Politics' website. It's assumed that you have already written the file that you want to add to the site, so this guide will focus on using GitHub to include your file in [our repository](https://github.com/Allied-Students-for-Another-Politics/website).
 
 ## Background Information
